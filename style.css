@@ -67,7 +67,6 @@ input, textarea { font-family: inherit; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  * { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
 
 /* ==========================================================================
@@ -356,7 +355,9 @@ input, textarea { font-family: inherit; }
 }
 .section__intro--light { color: var(--mist); }
 
-/*A Solução — features grid*/
+/* ==========================================================================
+   A Solução — features grid
+   ========================================================================== */
 .features__grid {
   display: grid;
   gap: 1.5rem;
@@ -385,7 +386,9 @@ input, textarea { font-family: inherit; }
 .feature-card p { color: var(--ink-soft); line-height: 1.6; }
 .feature-card strong { color: var(--ink); }
 
-/*Público-alvo */
+/* ==========================================================================
+   Público-alvo
+   ========================================================================== */
 .audience__grid {
   display: grid;
   gap: 3rem;
@@ -395,17 +398,20 @@ input, textarea { font-family: inherit; }
 .audience__visual { display: flex; justify-content: center; }
 .audience__frame {
   position: relative;
+  display: grid;
   width: 100%; max-width: 300px;
   aspect-ratio: 4 / 5;
   border-radius: var(--radius-lg);
   overflow: hidden;
   background: linear-gradient(155deg, var(--indigo-2), var(--jovi-blue) 140%);
 }
-.audience__frame .corner { border-color: var(--amber); }
+.audience__frame .corner { border-color: var(--amber); z-index: 1; }
 .audience__img {
-  position: absolute; inset: 0;
+  grid-area: 1 / 1;
   width: 100%;
   height: 100%;
+  min-width: 0;
+  min-height: 0;
   object-fit: cover;
   display: block;
 }
@@ -525,7 +531,9 @@ input, textarea { font-family: inherit; }
   resize: vertical;
 }
 .form-field input:focus, .form-field textarea:focus { border-color: var(--jovi-blue); outline: none; }
-.form-status { font-size: .85rem; color: var(--jovi-blue); min-height: 1.2em; }
+.form-status { font-size: .85rem; font-weight: 600; color: var(--jovi-blue); min-height: 1.2em; }
+.form-status--success { color: #2FAE66; }
+.form-status--error { color: #E5484D; }
 
 /* ==========================================================================
    Footer
