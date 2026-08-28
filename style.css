@@ -1,7 +1,3 @@
-/* ==========================================================================
-   JOVI Lens — Landing Page
-   Tokens
-   ========================================================================== */
 :root {
   --ink:        #0B0E1A;
   --indigo:     #141B3D;
@@ -27,9 +23,6 @@
   --section-pad: 4.5rem;
 }
 
-/* ==========================================================================
-   Reset
-   ========================================================================== */
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 html, body { max-width: 100%; overflow-x: hidden; }
@@ -69,9 +62,6 @@ input, textarea { font-family: inherit; }
   html { scroll-behavior: auto; }
 }
 
-/* ==========================================================================
-   Shared bits: eyebrow, buttons, corner-bracket signature
-   ========================================================================== */
 .eyebrow {
   display: inline-flex; align-items: center; gap: .5rem;
   font-family: var(--font-mono);
@@ -105,7 +95,6 @@ input, textarea { font-family: inherit; }
 .section--paper .btn--ghost { border-color: var(--ink); }
 .btn--block { width: 100%; }
 
-/* corner-bracket signature: mimics camera autofocus brackets */
 .corner {
   position: absolute;
   width: 18px; height: 18px;
@@ -116,9 +105,6 @@ input, textarea { font-family: inherit; }
 .corner--bl { bottom: -2px; left: -2px; border-right: none; border-top: none; }
 .corner--br { bottom: -2px; right: -2px; border-left: none; border-top: none; }
 
-/* ==========================================================================
-   Header / Nav — grid
-   ========================================================================== */
 .site-header {
   position: sticky; top: 0; z-index: 100;
   background: rgba(11,14,26,.9);
@@ -194,9 +180,6 @@ input, textarea { font-family: inherit; }
   font-weight: 600;
 }
 
-/* ==========================================================================
-   Hero
-   ========================================================================== */
 .hero {
   background: radial-gradient(120% 100% at 15% 0%, var(--indigo-2) 0%, var(--ink) 55%);
   color: var(--white);
@@ -229,7 +212,6 @@ input, textarea { font-family: inherit; }
 }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 1rem; color: var(--white); }
 
-/* phone mockup */
 .hero__visual { display: flex; justify-content: center; }
 .phone {
   position: relative;
@@ -332,9 +314,6 @@ input, textarea { font-family: inherit; }
   50% { transform: rotate(45deg) translate(4px,-4px); }
 }
 
-/* ==========================================================================
-   Generic section scaffolding
-   ========================================================================== */
 .section { padding: var(--section-pad) var(--gutter); overflow: hidden; }
 .section--paper { background: var(--paper); }
 .section--dark { background: var(--ink); color: var(--white); }
@@ -355,9 +334,6 @@ input, textarea { font-family: inherit; }
 }
 .section__intro--light { color: var(--mist); }
 
-/* ==========================================================================
-   A Solução — features grid
-   ========================================================================== */
 .features__grid {
   display: grid;
   gap: 1.5rem;
@@ -386,9 +362,6 @@ input, textarea { font-family: inherit; }
 .feature-card p { color: var(--ink-soft); line-height: 1.6; }
 .feature-card strong { color: var(--ink); }
 
-/* ==========================================================================
-   Público-alvo
-   ========================================================================== */
 .audience__grid {
   display: grid;
   gap: 3rem;
@@ -437,9 +410,6 @@ input, textarea { font-family: inherit; }
 }
 .audience__stat-value { color: var(--mist); line-height: 1.55; max-width: 55ch; }
 
-/* ==========================================================================
-   Galeria
-   ========================================================================== */
 .gallery__grid {
   display: grid;
   gap: 2rem;
@@ -456,9 +426,6 @@ input, textarea { font-family: inherit; }
 }
 .gallery-item strong { color: var(--ink); }
 
-/* ==========================================================================
-   Equipe
-   ========================================================================== */
 .team__grid {
   display: grid;
   gap: 1.5rem;
@@ -493,9 +460,6 @@ input, textarea { font-family: inherit; }
 }
 .team-card__bio { color: var(--mist); font-size: .9rem; line-height: 1.55; }
 
-/* ==========================================================================
-   Contato
-   ========================================================================== */
 .contact__grid {
   display: grid;
   gap: 3rem;
@@ -535,9 +499,6 @@ input, textarea { font-family: inherit; }
 .form-status--success { color: #2FAE66; }
 .form-status--error { color: #E5484D; }
 
-/* ==========================================================================
-   Footer
-   ========================================================================== */
 .site-footer {
   background: var(--ink);
   color: var(--mist);
@@ -555,11 +516,7 @@ input, textarea { font-family: inherit; }
 .footer__nav { display: flex; flex-wrap: wrap; gap: 1.25rem; font-size: .85rem; }
 .footer__nav a:hover { color: var(--white); }
 
-/* ==========================================================================
-   Tablet — 768px+
-   (o conteúdo nunca fica "boxado" com margin:auto — o respiro lateral
-   vem do padding das seções, escalando por breakpoint)
-   ========================================================================== */
+/* RESPONSIVIDADE */
 @media (min-width: 768px) {
   :root { --gutter: 4rem; --section-pad: 6rem; }
 
@@ -595,9 +552,6 @@ input, textarea { font-family: inherit; }
   .footer__grid { grid-template-columns: auto 1fr auto; }
 }
 
-/* ==========================================================================
-   Desktop — 992px+
-   ========================================================================== */
 @media (min-width: 992px) {
   :root { --gutter: 5rem; --section-pad: 7rem; }
 
@@ -618,9 +572,6 @@ input, textarea { font-family: inherit; }
   .team__grid { grid-template-columns: repeat(4, 1fr); }
 }
 
-/* ==========================================================================
-   Desktop grande — 1200px+
-   ========================================================================== */
 @media (min-width: 1200px) {
   :root { --gutter: 6rem; --section-pad: 8rem; }
 
@@ -630,9 +581,6 @@ input, textarea { font-family: inherit; }
   .contact__copy h2 { font-size: 2.5rem; }
 }
 
-/* ==========================================================================
-   Telas largas — 1400px+
-   ========================================================================== */
 @media (min-width: 1400px) {
   :root { --gutter: 9rem; --section-pad: 9rem; }
 

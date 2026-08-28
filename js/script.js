@@ -1,7 +1,4 @@
-// JOVI Lens — interações da Landing Page
-
 document.addEventListener('DOMContentLoaded', () => {
-  /* Menu mobile (hamburger) */
   const navToggle = document.getElementById('navToggle');
   const primaryNav = document.getElementById('primaryNav');
 
@@ -11,7 +8,6 @@ document.addEventListener('DOMContentLoaded', () => {
       navToggle.setAttribute('aria-expanded', String(isOpen));
     });
 
-    // Fecha o menu ao clicar em um link (útil no mobile)
     primaryNav.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', () => {
         primaryNav.classList.remove('is-open');
@@ -20,7 +16,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* Destaca o link ativo do menu conforme a seção visível */
   const sections = document.querySelectorAll('main section[id]');
   const navLinks = document.querySelectorAll('.nav-link');
 
@@ -42,7 +37,6 @@ document.addEventListener('DOMContentLoaded', () => {
     sections.forEach((section) => spy.observe(section));
   }
 
-  /* Formulário de contato — feedback simples sem back-end */
   const form = document.getElementById('contactForm');
   const status = document.getElementById('formStatus');
 
